@@ -10,6 +10,19 @@ The analysis uses SQL, Excel and Tableau to convert raw order data into meaningf
 
 **Reporting Period:** October 5 – November 1, 2026
 
+## 📊 Live Tableau Dashboard
+
+Explore the interactive Blinkit Delivery SLA Performance Dashboard:
+
+[**View Blinkit SLA Dashboard on Tableau Public**](https://public.tableau.com/views/Blinkit_SLA_DASHBOARD/BlinkitSLAPerformanceDashboard)
+
+The dashboard includes:
+- Overall SLA compliance: 79.01%
+- First 7 days vs Last 7 days performance
+- Daily SLA trend with an 80% target
+- Cluster-wise and hour-band heatmap
+- Category-wise SLA analysis
+
 ## Business Problem
 
 The Regional Operations Director needs to identify areas where delivery performance is below the 80% SLA target.
