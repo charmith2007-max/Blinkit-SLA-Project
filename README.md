@@ -154,4 +154,4 @@ Cancelled orders are excluded from the calculation.
 4. Execute the SQL scripts in order.
 5. Use the exported CSV files in Excel and Tableau.
 
-**Important:** Run the data generator only when
+**Important:**Run the data generator only when you want to recreate the simulated dataset. Running it again may overwrite the existing database.
